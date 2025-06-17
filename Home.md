@@ -109,3 +109,8 @@ Thank you to all contributors who help improve Fortify Schema!
 
 **Last Updated**: June 17, 2025, 09:40 AM GMT  
 **Next Review**: Upon completion of TypeScript Compiler API integration
+[MIGRATION.md](https://github.com/user-attachments/files/20772755/MIGRATION.md)
+[QUICK-REFERENCE.md](https://github.com/user-attachments/files/20772756/QUICK-REFERENCE.md)
+[README.md](https://github.com/user-attachments/files/20772758/README.md)
+[EXAMPLES.md](https://github.com/user-attachments/files/20772759/EXAMPLES.md)
+[FIELD-TYPES.md](https://github.com/user-attachments/files/20772760/FIELD-TYPES.md)
